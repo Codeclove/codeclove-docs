@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /CONTEXT
+
+Sitemap: https://docs.codeclove.com/sitemap.xml
