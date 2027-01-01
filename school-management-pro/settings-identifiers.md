@@ -29,16 +29,17 @@ CodeClove School Management Pro gives administrators precise control over how au
 
 | Identifier Type | Token Structure Example | Sample Output | Purpose |
 |---|---|---|---|
-| **Application Reference** | `NX-APP-{YYYY}-{####}` | `NX-APP-2026-0001` | Temporary tracking number for online admission applicants |
-| **Staff Application Ref** | `NX-STF-{YYYY}-{####}` | `NX-STF-2026-0001` | Candidate tracking number for job applicants |
-| **Admission Number** | `NX-ADM-{YYYY}-{####}` | `NX-ADM-2026-0105` | Permanent school admission identity generated upon conversion |
-| **Student Number** | `NX-STU-{YYYY}-{####}` | `NX-STU-2026-0105` | Internal student profile code |
-| **Staff / Employee ID** | `NX-EMP-{YYYY}-{####}` | `NX-EMP-2026-0012` | Official employee ID badge code |
-| **Invoice Number** | `NX-INV-{YYYY}-{####}` | `NX-INV-2026-0412` | Official billing receipt and invoice number |
+| **Application Reference** | `APP-{YYYY}-{####}` | `APP-2027-0001` | Temporary tracking number for online admission applicants |
+| **Staff Application Ref** | `STFAPP-{YYYY}-{####}` | `STFAPP-2027-0001` | Candidate tracking number for job applicants *(US/GB preset uses `STF-APP`)* |
+| **Admission Number** | `ADM-{YYYY}-{####}` | `ADM-2027-0105` | Permanent school admission identity generated upon conversion |
+| **Student Number** | `STU-{YYYY}-{####}` | `STU-2027-0105` | Internal student profile code |
+| **Staff / Employee ID** | `EMP-{YYYY}-{####}` | `EMP-2027-0012` | Official employee ID badge code |
+| **Invoice Number** | `INV-{YYYY}-{####}` | `INV-2027-0412` | Official billing receipt and invoice number |
+| **Payment Receipt Number** | `PAY-{YYYY}-{####}` | `PAY-2027-0001` | Official fee payment receipt identifier |
 
 ### Configuration Parameters
 * **Prefix:** Custom text prefix (e.g., `SJA-`, `DPS-`, `INV-`).
-* **Year Token:** `{YYYY}` for 4-digit year (e.g., `2026`) or `{YY}` for 2-digit year (e.g., `26`).
+* **Year Token:** `{YYYY}` for 4-digit year (e.g., `2027`) or `{YY}` for 2-digit year (e.g., `27`).
 * **Sequence Padding:** `{####}` defines leading zero padding (e.g., `{####}` produces `0001`, `{###}` produces `001`).
 * **Next Sequence Number:** Starting index counter (e.g., start sequence at `1001`).
 * **Annual Reset:** Toggle whether numbering sequences reset to 1 automatically at the start of a new academic session.
@@ -56,9 +57,9 @@ Ensure date formats, currency symbols, and timezones align with your regional op
    * **Currency Position:** Display symbol before amount (`$500`) or after amount (`500 USD`).
    * **Decimal Precision:** Number of decimal places for fee transactions (e.g., `2` for `$500.00` or `0` for whole integers).
    * **Date Format:** Select standard regional notation:
-     * `DD/MM/YYYY` (e.g., 31/03/2026)
-     * `MM/DD/YYYY` (e.g., 03/31/2026)
-     * `YYYY-MM-DD` (e.g., 2026-03-31)
+     * `DD/MM/YYYY` (e.g., 31/03/2027)
+     * `MM/DD/YYYY` (e.g., 03/31/2027)
+     * `YYYY-MM-DD` (e.g., 2027-03-31)
    * **Time Format:** `12-hour (AM/PM)` or `24-hour`.
    * **First Day of Week:** `Monday` or `Sunday`.
    * **RTL Layout Mode:** Enable right-to-left UI rendering for Arabic, Hebrew, or Urdu environments.

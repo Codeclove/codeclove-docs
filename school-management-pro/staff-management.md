@@ -40,13 +40,13 @@ Embed shortcodes on any page to collect staff applications online.
 
 ### Staff Application Form Shortcode
 ```text
-[nexora_staff_application_form]
+[codeclove_staff_application_form]
 ```
 Embeds an application form capturing applicant details, resume/CV upload, educational qualifications, and teaching experience.
 
 ### Staff Application Status Shortcode
 ```text
-[nexora_staff_application_status]
+[codeclove_staff_application_status]
 ```
 Enables applicants to check their hiring status using their application reference number and phone number.
 
@@ -60,7 +60,7 @@ When a prospective employee applies online:
 2. Click on an applicant's dossier to review their resume, qualifications, and references.
 3. Update review status: `Submitted`, `Under Review`, `Interview Scheduled`, `Offer Extended`, `Accepted`, `Rejected`.
 4. When hiring is confirmed, click **Convert to Staff**:
-   * Auto-assign the official **Employee ID** (e.g., `NX-EMP-2026-0012`).
+   * Auto-assign the official **Employee ID** (e.g., `EMP-2027-0012`).
    * Assign primary **Department** and **Designation**.
    * Assign their system role (e.g., *Teacher* or *Accountant*).
    * Choose login creation behavior: create WordPress user immediately and email login credentials, or save profile without login.

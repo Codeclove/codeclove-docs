@@ -25,10 +25,14 @@ Fee types represent individual categories of charges:
 1. Navigate to **School Management Pro > Finance > Fee Types**.
 2. Click **Add Fee Type**.
 3. Configure fee head parameters:
-   * **Fee Type Name:** e.g., `Tuition Fee`, `Admission Fee`, `Laboratory & Computer Fee`, `Library Fee`, `Transportation Fee`, `Examination Fee`.
+   * **Fee Type Name:** e.g., `Tuition Fee`, `Admission Fee`, `Laboratory & Computer Fee`, `Examination Fee`, `Activity Fee`.
    * **Fee Code:** Short code (e.g., `TUIT-01`, `LAB-01`).
    * **Description:** Optional details describing the charge.
 4. Click **Save Fee Type**.
+
+::: info Custom Fee Heads vs. Operational Modules
+You can create any custom fee head label for invoicing (including transport or library fee lines). Dedicated Transport, Hostel, Library, and Zoom operational modules are not included.
+:::
 
 ---
 
@@ -42,7 +46,7 @@ Group multiple fee types together and assign them to specific classes with sched
 4. Add line-item fee types and enter the exact amount for each:
    * `Tuition Fee`: $500.00
    * `Computer Lab Fee`: $75.00
-   * `Library Fee`: $25.00
+   * `Examination Fee`: $25.00
 5. Configure payment schedule:
    * **Payment Frequency:** `One-time (Annual)`, `Term-wise (Term 1 / Term 2)`, `Quarterly`, or `Monthly`.
    * **Due Date:** Specify the deadline date for each installment.
@@ -60,7 +64,7 @@ Invoices can be generated in bulk for entire classes or created individually for
 2. Click **Generate Batch Invoices**.
 3. Select the **Academic Session**, **Class**, and the assigned **Fee Structure / Term**.
 4. Review the student preview list.
-5. Click **Generate Invoices**. The system creates individualized invoices with unique invoice numbers (e.g., `NX-INV-2026-0412`) for all active students in that class.
+5. Click **Generate Invoices**. The system creates individualized invoices with unique invoice numbers (e.g., `INV-2027-0412`) for all active students in that class.
 
 ### Creating a Single Invoice
 1. In **School Management Pro > Finance > Invoices**, click **Create Single Invoice**.
@@ -79,11 +83,15 @@ When a parent or student pays fees, record the transaction in the system:
 3. Click **Record Payment**.
 4. Fill in transaction details:
    * **Amount Paid:** Enter full payment or partial payment amount.
-   * **Payment Method:** `Cash`, `Cheque / Check`, `Bank Transfer / NEFT`, `UPI`, `Credit / Debit Card`, or `Online Gateway`.
+   * **Payment Method:** `Cash`, `Cheque / Check`, `Bank Transfer / NEFT`, `UPI / QR`, `Credit / Debit Card`, or `Online Gateway` (**Stripe** or **PayPal**).
    * **Transaction / Reference Number:** e.g., Cheque number or bank reference code.
    * **Payment Date:** Defaults to today.
    * **Notes / Remarks:** Optional cashier notes.
 5. Click **Submit Payment**.
+
+::: info Payment Gateways (v1.2.0)
+In-plugin online student fee collection supports **Stripe** and **PayPal** in `v1.2.0`. Cash, cheque, bank transfer, and UPI/QR are tracked manually as offline receipts. (CodeClove store checkout on `codeclove.com` accepts PayPal and Razorpay for plugin license purchases.)
+:::
 
 ---
 

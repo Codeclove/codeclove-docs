@@ -15,7 +15,7 @@ This document defines the canonical domain model, vocabulary, and entity relatio
 
 ---
 
-## 2. Nexora
+## 2. CodeClove School Management Pro
 
 ### 2.1 Academic Hierarchy
 * **Academic Session (`academic_session`):** A discrete operational school year (e.g., `2026-2027`) binding all classes, student enrollments, attendance logs, and fee ledgers.
@@ -26,19 +26,21 @@ This document defines the canonical domain model, vocabulary, and entity relatio
 * **Preset (`preset`):** A pre-configured country template (India CBSE/ICSE, US K-12, UK National) applying terminology, grading systems, and default grade structures without altering the underlying data schema.
 
 ### 2.2 Student Lifecycle & Admissions
-* **Inquiry (`admission_inquiry`):** An initial lightweight prospective inquiry submitted via `[nexora_inquiry_form]`.
-* **Admission Application (`admission_application`):** A formal prospective student application submitted via `[nexora_admission_form]`, containing applicant details and uploaded identity documents.
-* **Application Reference:** A temporary tracking identifier (e.g., `NX-APP-2026-0042`) used by applicants to check application status via `[nexora_application_status]`.
+* **Inquiry (`admission_inquiry`):** An initial lightweight prospective inquiry submitted via `[codeclove_inquiry_form]`.
+* **Admission Application (`admission_application`):** A formal prospective student application submitted via `[codeclove_admission_form]`, containing applicant details and uploaded identity documents.
+* **Application Reference:** A temporary tracking identifier (e.g., `APP-2027-0042`) used by applicants to check application status via `[codeclove_application_status]`.
 * **Student Record (`student`):** A permanent Student Information System (SIS) record created solely after staff reviews, approves, and converts an admission application.
-* **Admission Number (`admission_number`):** The permanent school admission identifier generated upon applicant conversion (e.g., `NX-ADM-2026-0105`).
+* **Admission Number (`admission_number`):** The permanent school admission identifier generated upon applicant conversion (e.g., `ADM-2027-0105`).
 * **Student Number (`student_number`):** An internal student identifier for daily administrative records.
 * **Roll Number (`roll_number`):** A class- and section-specific ordering number assigned after unit/group enrollment.
 * **Student Promotion (`student_promotion`):** The end-of-year academic transition moving students to the subsequent grade or retaining them based on academic criteria.
+* **Student & Parent Portal:** A self-service portal application mounted via `[codeclove_portal]`.
 
 ### 2.3 Staff & Roles
 * **Staff Member (`staff_member`):** An employee or faculty record containing departmental assignment, designation, contact info, and linked WordPress user.
-* **Staff Application (`staff_application`):** A prospective employment application submitted via `[nexora_staff_application_form]`.
-* **Staff ID / Employee ID (`employee_id`):** A unique staff identifier (e.g., `NX-EMP-2026-0012`) assigned upon staff onboarding.
+* **Staff Application (`staff_application`):** A prospective employment application submitted via `[codeclove_staff_application_form]`.
+* **Staff Status Lookup:** Candidate hiring pipeline tracking via `[codeclove_staff_application_status]`.
+* **Staff ID / Employee ID (`employee_id`):** A unique staff identifier (e.g., `EMP-2027-0012`) assigned upon staff onboarding.
 * **Role-Based Access Control (RBAC):** Permission matrix assigning specific operational capabilities to roles (Principal, Administrator, Teacher, Accountant, Front Desk).
 
 ### 2.4 Attendance & Timetable
@@ -48,11 +50,11 @@ This document defines the canonical domain model, vocabulary, and entity relatio
 * **Teacher Substitution (`substitution`):** A temporary reassignment of an absent teacher's scheduled period to available faculty.
 
 ### 2.5 Finance & Billing
-* **Fee Type / Head (`fee_type`):** A reusable charge category (e.g., Tuition Fee, Laboratory Fee, Transport Fee, Admission Fee).
+* **Fee Type / Head (`fee_type`):** A reusable charge category (e.g., Tuition Fee, Laboratory Fee, Examination Fee, Admission Fee).
 * **Fee Structure (`fee_structure`):** A composite billing template combining fee heads, payment schedules, and due dates assigned to specific classes.
 * **Invoice (`invoice`):** A formal bill generated for an enrolled student.
 * **Invoice Line Item (`invoice_line_item`):** An individual itemized charge inside an invoice.
-* **Payment (`payment`):** A recorded financial transaction applied against one or more invoices (Cash, Cheque, Bank Transfer, Online).
+* **Payment (`payment`):** A recorded financial transaction applied against one or more invoices (Cash, Cheque, Bank Transfer, UPI/QR, Stripe, PayPal).
 * **Defaulter Record:** An overdue balance record tracking unpaid or partially paid student invoices.
 
 ---

@@ -1,21 +1,57 @@
 import { defineConfig } from 'vitepress';
 
+const SITE_URL = 'https://docs.codeclove.com';
+const SITE_DESCRIPTION =
+  'Official setup guides, system requirements, and shortcode reference for CodeClove School Management Pro & HR Press Pro self-hosted WordPress plugins.';
+const OG_IMAGE = `${SITE_URL}/og-image.png`;
+
 export default defineConfig({
   title: 'CodeClove Docs',
-  description: 'Documentation and setup guides for CodeClove plugins.',
+  description: SITE_DESCRIPTION,
   cleanUrls: true,
   lastUpdated: true,
+  srcExclude: ['CONTEXT.md', '**/CONTEXT.md'],
   sitemap: {
-    hostname: 'https://docs.codeclove.com',
+    hostname: SITE_URL,
   },
   head: [
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/logo.svg' }],
     ['meta', { name: 'theme-color', content: '#2563eb' }],
     ['meta', { property: 'og:type', content: 'website' }],
     ['meta', { property: 'og:site_name', content: 'CodeClove Docs' }],
-    ['meta', { property: 'og:title', content: 'CodeClove Docs: Plugin Documentation & Setup Guides' }],
-    ['meta', { property: 'og:description', content: 'Setup guides, architecture docs, and references for CodeClove School Management Pro and HR Press Pro.' }],
   ],
+  transformHead({ pageData }) {
+    if (pageData.isNotFound) return;
+
+    let path = pageData.relativePath
+      .replace(/(^|\/)index\.md$/, '$1')
+      .replace(/\.md$/, '');
+    if (path && !path.startsWith('/')) {
+      path = `/${path}`;
+    }
+    const canonicalUrl = path ? `${SITE_URL}${path}` : `${SITE_URL}/`;
+    const ogTitle = pageData.title
+      ? `${pageData.title} | CodeClove Docs`
+      : 'CodeClove Docs: Plugin Documentation & Setup Guides';
+    const ogDescription =
+      pageData.frontmatter?.description ||
+      pageData.description ||
+      SITE_DESCRIPTION;
+
+    return [
+      ['link', { rel: 'canonical', href: canonicalUrl }],
+      ['meta', { property: 'og:url', content: canonicalUrl }],
+      ['meta', { property: 'og:title', content: ogTitle }],
+      ['meta', { property: 'og:description', content: ogDescription }],
+      ['meta', { property: 'og:image', content: OG_IMAGE }],
+      ['meta', { property: 'og:image:width', content: '1200' }],
+      ['meta', { property: 'og:image:height', content: '630' }],
+      ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
+      ['meta', { name: 'twitter:title', content: ogTitle }],
+      ['meta', { name: 'twitter:description', content: ogDescription }],
+      ['meta', { name: 'twitter:image', content: OG_IMAGE }],
+    ];
+  },
   markdown: {
     theme: { light: 'github-light', dark: 'github-dark' },
   },
@@ -119,7 +155,7 @@ export default defineConfig({
     },
     footer: {
       message: 'WordPress plugins & themes by CodeClove.',
-      copyright: 'Copyright © 2026 CodeClove. All rights reserved.',
+      copyright: 'Copyright © 2027 CodeClove. All rights reserved.',
     },
   },
 });

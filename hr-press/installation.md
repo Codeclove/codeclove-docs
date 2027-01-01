@@ -5,7 +5,7 @@ Install HR Press Pro, activate your license, and enable automatic dashboard upda
 ---
 
 ::: tip Prerequisites
-Ensure your server meets the minimum requirements: **PHP 7.0+**, **WordPress 5.5+**, and **MySQL 5.6+ / MariaDB 10.1+**.
+Ensure your server meets the minimum requirements: **PHP 7.4+ (8.4 / 8.5 recommended)**, **WordPress 6.0+ (7.2 current stable)**, and **MySQL 5.6+ / MariaDB 10.1+** (**MySQL 8.4 / 9.7 LTS or MariaDB 11.4 / 11.8 / 12.3 LTS** recommended).
 :::
 
 <div class="step-list">

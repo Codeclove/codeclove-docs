@@ -1,6 +1,6 @@
 # CodeClove School Management Pro
 
-**CodeClove School Management Pro** is a self-hosted school management and ERP plugin for WordPress. It runs entirely in WordPress, with no external service dependency, and handles academic and administrative operations directly from the dashboard.
+**CodeClove School Management Pro** is a self-hosted school management plugin for WordPress. Core academic, student, staff, attendance, and fee records live directly inside your WordPress database; optional SMS, Stripe, and PayPal integrations connect to your own provider accounts.
 
 ---
 
@@ -24,9 +24,9 @@ CodeClove School Management Pro runs on standard WordPress-compatible PHP hostin
 
 | Requirement | Minimum | Recommended |
 |---|---|---|
-| **WordPress** | 6.5 or higher | Latest stable release (6.7+) |
-| **PHP Version** | 8.1 or higher | PHP 8.2 or 8.3 |
-| **MySQL / MariaDB** | MySQL 5.7+ / MariaDB 10.3+ | MySQL 8.0+ / MariaDB 10.6+ |
+| **WordPress** | 6.5 or higher | WordPress 7.2 (current stable) |
+| **PHP Version** | 8.1 or higher (v1.2.0 header floor; 8.1 EOL Dec 2025, 8.2 EOL Dec 2026) | PHP 8.4 or 8.5 |
+| **MySQL / MariaDB** | MySQL 5.7+ / MariaDB 10.3+ | MySQL 8.4 / 9.7 LTS or MariaDB 11.4 / 11.8 / 12.3 LTS |
 | **PHP Memory Limit** | 128 MB | 256 MB or higher |
 | **Required PHP Extensions** | `curl`, `json`, `mbstring`, `zip` | Standard WordPress extensions |
 | **HTTPS** | Required | SSL Certificate active |

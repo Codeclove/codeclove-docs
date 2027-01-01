@@ -38,10 +38,10 @@ Administrators can inspect and customize capabilities assigned to any role:
 
 ## 3. Creating Custom Staff Roles
 
-For schools with specialized staffing requirements (e.g., *Transport Manager*, *Hostel Warden*, *Exam Coordinator*):
+For schools with specialized staffing requirements (e.g., *Admissions Counselor*, *Fee Clerk*, *Exam Coordinator*):
 
 1. In **School Management Pro > Staff & HR > Roles & Permissions**, click **Add Custom Role**.
-2. Enter the **Role Name** (e.g., `Exam Coordinator` or `Transport Supervisor`).
+2. Enter the **Role Name** (e.g., `Exam Coordinator` or `Admissions Counselor`).
 3. Select the base template to clone initial permissions from, or start with a clean profile.
 4. Check the exact operational capabilities required for that role.
 5. Click **Create Role**.

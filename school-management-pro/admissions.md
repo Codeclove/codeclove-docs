@@ -11,19 +11,19 @@ Use these shortcodes to embed application and tracking forms on any page or post
 ### Admission Form Shortcode
 Embed the full student registration form for active admission cycles:
 ```text
-[nexora_admission_form]
+[codeclove_admission_form]
 ```
 
 ### Inquiry Form Shortcode
 Embed a lightweight inquiry form for prospective parents seeking information:
 ```text
-[nexora_inquiry_form]
+[codeclove_inquiry_form]
 ```
 
 ### Application Status Lookup Shortcode
 Provide a self-service tracking portal where applicants check their review status using their reference number and date of birth:
 ```text
-[nexora_application_status]
+[codeclove_application_status]
 ```
 
 ---
@@ -49,7 +49,7 @@ Configure required documents, review stages, and notification recipients before 
 
 ## 3. The Application Review Pipeline
 
-When an applicant submits a form, an **Application Reference** (e.g., `NX-APP-2026-0042`) is generated and the dossier appears in the admissions queue:
+When an applicant submits a form, an **Application Reference** (e.g., `APP-2027-0042`) is generated and the dossier appears in the admissions queue:
 
 1. Navigate to **School Management Pro > Students > Admissions** (or **Admissions > Applications**).
 2. Use status filters to manage the review pipeline:
@@ -75,7 +75,7 @@ Once an applicant is **Accepted** and registration fees are received, convert th
 3. In the conversion modal, configure enrollment details:
    * **Academic Session:** Select the active academic session.
    * **Class & Section:** Place the student into their designated grade and homeroom section.
-   * **Admission Number:** Auto-generated from your custom sequence (e.g., `NX-ADM-2026-0105`) or manually specified.
+   * **Admission Number:** Auto-generated from your custom sequence (e.g., `ADM-2027-0105`) or manually specified.
    * **Student Number:** Auto-generated internal ID.
    * **Roll Number:** Assign the student's classroom roll number.
    * **Initial Fee Structure:** Optionally assign an initial admission/tuition fee structure.

@@ -9,7 +9,7 @@ Broadcast company-wide announcements, policy updates, and department-specific no
 1. Navigate to **HR Press > Announcements**.
 2. Click **Add Announcement**.
 3. Configure the announcement fields:
-   * **Title:** e.g., `Annual Company Retreat 2026`, `New Health Insurance Policy Details`.
+   * **Title:** e.g., `Annual Company Retreat 2027`, `New Health Insurance Policy Details`.
    * **Announcement Content:** Rich text editor for body copy, instructions, and bullet points.
    * **Target Audience:**
      * `All Employees`: Broadcast to all registered staff members.

@@ -10,13 +10,13 @@
       <div class="portal-card">
         <div class="card-header-row">
           <div class="card-icon-box">
-            <img src="/icons/nexora.svg" alt="CodeClove School Management Pro" width="24" height="24" />
+            <img src="/icons/school-management.svg" alt="CodeClove School Management Pro" width="24" height="24" />
           </div>
-          <span class="card-category-badge">School ERP</span>
+          <span class="card-category-badge">School Management</span>
         </div>
         
         <h2 class="card-product-title">CodeClove School Management Pro</h2>
-        <p class="card-product-desc">Enterprise-grade self-hosted school information system. Manage academic sessions, timetables, admissions, attendance, and fee invoicing.</p>
+        <p class="card-product-desc">Self-hosted school management plugin for WordPress. Manage academic sessions, timetables, admissions, attendance, fee invoicing, and parent portals.</p>
 
         <div class="card-links-list">
           <div class="card-links-heading">Popular Guides</div>

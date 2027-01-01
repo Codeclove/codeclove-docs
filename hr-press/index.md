@@ -25,9 +25,9 @@ HR Press Pro runs on standard WordPress hosting environments.
 
 | Requirement | Minimum | Recommended |
 |---|---|---|
-| **WordPress** | 5.5 or higher | Latest stable release (6.7+) |
-| **PHP Version** | 7.0 or higher | PHP 8.1, 8.2, or 8.3 |
-| **MySQL / MariaDB** | MySQL 5.6+ / MariaDB 10.1+ | MySQL 8.0+ / MariaDB 10.6+ |
+| **WordPress** | 6.0 or higher | WordPress 7.2 (current stable) |
+| **PHP Version** | 7.4 or higher (8.1 EOL Dec 2025, 8.2 EOL Dec 2026) | PHP 8.4 or 8.5 |
+| **MySQL / MariaDB** | MySQL 5.6+ / MariaDB 10.1+ | MySQL 8.4 / 9.7 LTS or MariaDB 11.4 / 11.8 / 12.3 LTS |
 | **PHP Memory Limit** | 128 MB | 256 MB or higher |
 | **PHP Extensions** | `curl`, `json`, `mbstring`, `zip` | Standard WordPress extensions |
 | **HTTPS** | Recommended | Active SSL Certificate |
